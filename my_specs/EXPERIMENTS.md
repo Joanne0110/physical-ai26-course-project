@@ -23,3 +23,7 @@ only in the light intensity range (800–1200 and 12000–16000). They were used
 `my_specs/pipeline/` holds the background scripts that chained recording, merging, verification, upload, training
 and evaluation on the cloud GPU (rounds v4–v6). They assume the cloud instance's paths and an existing
 `huggingface-cli` / `wandb` login; no credentials are stored in them.
+
+`my_specs/lighting.ttl` (Image Augmentations axis): rect_light intensity 2500–8000 and colour temperature
+3000–6500 K (the evaluation ranges), 3x3 bins, >= 3 episodes per cell. Added after the lighting stress test and
+checked on the saved stores (no new data): v1–v6 cover only 1–2 of the 9 cells; spec not met.
